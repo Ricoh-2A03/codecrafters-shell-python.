@@ -8,7 +8,6 @@ def main():
     while command != "exit":
         sys.stdout.write("$ ")
         command = input()
-        print(f"[debug] raw input: {repr(command)}")
         if command != "exit":
             print(f"{command}: command not found")
 
