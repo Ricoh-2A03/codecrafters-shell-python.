@@ -25,7 +25,7 @@ def type_command(args):  # Changed name to avoid conflict with built-in type()
     elif cmd_to_check == "type":
         print(f"{cmd_to_check} is a shell builtin")
     else:
-        print(f"{cmd_to_check}: command not found")
+        print(f"{cmd_to_check}: not found")
 
 def main():
     command = ''
